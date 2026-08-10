@@ -1,6 +1,11 @@
 # CineSync
 
-[![Status: Active](https://img.shields.io/badge/Status-Active-brightgreen.svg)]
+> ⚠️ **DEPRECATED / INACTIVE** — archived for reference. See the `assets/` + `docs/`
+> directories for prior work; no further development is planned. Superseded by
+> [`scorestrata`](https://github.com/ishan-parihar/scorestrata) and the
+> `CONTENT-CREATION/openscript` pipeline for media automation.
+
+[![Status: Archived](https://img.shields.io/badge/Status-Archived-6b7280.svg)]
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Language: Python](https://img.shields.io/badge/Language-Python-blue.svg)](https://www.python.org/)
 
