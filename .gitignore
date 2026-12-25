@@ -49,3 +49,10 @@ web-ui/frontend/.env.local
 .memsearch/
 .contexty/
 .sisyphus/
+
+# Sanitization hygiene (portfolio-sanitize_q4m8)
+.env.*
+!.env.example
+*.pem
+.serena/
+.cortexkit/
